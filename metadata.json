@@ -1,0 +1,6 @@
+{
+  "name": "Dose d'espoir",
+  "description": "Plateforme numérique premium et système de gestion de cabinet pour la psychologue Dr. Zahra Belhocine à Cité Rousseau, Tiaret, Algérie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
